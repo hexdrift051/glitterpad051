@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Demo photo: lane blocked by a parked vehicle in front of collection bins">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#f8fafc"/></linearGradient>
+    <linearGradient id="lane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94a3b8"/><stop offset="1" stop-color="#475569"/></linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#c2410c"/></linearGradient>
+    <linearGradient id="bin4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#sky4)"/>
+  <g fill="#cbd5e1"><rect x="20" y="58" width="130" height="214" rx="4"/><rect x="170" y="92" width="104" height="180" rx="4"/><rect x="500" y="70" width="124" height="202" rx="4"/></g>
+  <g fill="#e2e8f0"><rect x="38" y="82" width="22" height="28" rx="2"/><rect x="78" y="82" width="22" height="28" rx="2"/><rect x="38" y="130" width="22" height="28" rx="2"/><rect x="190" y="114" width="20" height="26" rx="2"/><rect x="224" y="114" width="20" height="26" rx="2"/><rect x="190" y="160" width="20" height="26" rx="2"/><rect x="522" y="94" width="22" height="28" rx="2"/><rect x="564" y="94" width="22" height="28" rx="2"/></g>
+  <rect x="296" y="86" width="190" height="186" fill="#e2e8f0" opacity=".55"/>
+  <text x="392" y="150" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">SERVICE LANE</text>
+  <rect x="0" y="268" width="640" height="152" fill="url(#lane)"/>
+  <path d="M0 268h640v20H0z" fill="#64748b"/>
+  <path d="M228 288l-22 132h38l14-132z" fill="#e2e8f0" opacity=".75"/><path d="M430 288l22 132h-38l-14-132z" fill="#e2e8f0" opacity=".75"/>
+  <ellipse cx="320" cy="380" rx="280" ry="22" fill="#0f172a" opacity=".25"/>
+  <!-- bins behind -->
+  <g opacity=".95">
+    <path d="M398 258h108l-9 104H408z" fill="url(#bin4)"/><rect x="390" y="246" width="124" height="18" rx="6" fill="#115e59"/>
+    <circle cx="420" cy="366" r="11" fill="#0f172a"/><circle cx="486" cy="366" r="11" fill="#0f172a"/>
+  </g>
+  <!-- parked vehicle blocking lane -->
+  <g>
+    <path d="M86 322c4-26 20-40 44-44l34-36c10-10 24-14 40-14h84c18 0 32 6 44 18l30 32c24 4 40 18 44 44v26c0 8-6 12-14 12H100c-8 0-14-4-14-12z" fill="url(#car)"/>
+    <path d="M182 280l24-28c6-6 14-10 24-10h66c12 0 20 4 28 12l24 26z" fill="#bae6fd"/>
+    <rect x="102" y="318" width="386" height="10" rx="5" fill="#7c2d12" opacity=".55"/>
+    <circle cx="168" cy="362" r="26" fill="#0f172a"/><circle cx="168" cy="362" r="11" fill="#94a3b8"/>
+    <circle cx="420" cy="362" r="26" fill="#0f172a"/><circle cx="420" cy="362" r="11" fill="#94a3b8"/>
+    <rect x="300" y="286" width="44" height="14" rx="4" fill="#fed7aa"/>
+    <text x="264" y="343" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff7ed" text-anchor="middle">PARKED · BLOCKING ACCESS</text>
+  </g>
+  <!-- barrier tape -->
+  <g stroke="#facc15" stroke-width="8" stroke-dasharray="22 12"><line x1="36" y1="228" x2="606" y2="300"/></g>
+  <rect x="18" y="382" width="196" height="22" rx="11" fill="#0f172a" opacity=".72"/>
+  <text x="116" y="397" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">DEMO PHOTO · blocked access</text>
+</svg>

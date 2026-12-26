@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Demo photo: green waste and branches piled at a collection point">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d1fae5"/><stop offset="1" stop-color="#f7fee7"/></linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#4ade80"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#166534"/></linearGradient>
+    <linearGradient id="leaf2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset="1" stop-color="#3f6212"/></linearGradient>
+    <linearGradient id="brown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a16207"/><stop offset="1" stop-color="#713f12"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#sky5)"/>
+  <circle cx="552" cy="70" r="30" fill="#fef08a" opacity=".85"/>
+  <g fill="#a7f3d0"><ellipse cx="120" cy="180" rx="84" ry="44"/><ellipse cx="92" cy="202" rx="60" ry="32"/><ellipse cx="152" cy="206" rx="60" ry="34"/></g>
+  <g fill="#d9f99d"><ellipse cx="520" cy="186" rx="88" ry="46"/><ellipse cx="488" cy="210" rx="60" ry="32"/><ellipse cx="560" cy="212" rx="56" ry="30"/></g>
+  <g stroke="#78350f" stroke-width="12" stroke-linecap="round"><line x1="118" y1="222" x2="114" y2="330"/><line x1="520" y1="226" x2="524" y2="330"/></g>
+  <rect x="0" y="310" width="640" height="110" fill="url(#grass)"/>
+  <rect x="0" y="356" width="640" height="64" fill="#a3a3a3"/>
+  <g stroke="#e5e7eb" stroke-width="6" stroke-dasharray="26 22"><line x1="0" y1="392" x2="640" y2="392"/></g>
+  <ellipse cx="330" cy="360" rx="250" ry="24" fill="#14532d" opacity=".22"/>
+  <!-- branches and palm fronds pile -->
+  <g stroke="url(#brown)" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M150 348c60-50 150-64 250-50 60 8 94 28 108 46"/>
+    <path d="M196 350c44-66 130-96 210-86 44 6 76 26 96 50"/>
+    <path d="M234 350c36-42 92-58 144-48 44 8 72 26 92 48"/>
+    <path d="M116 352c72-30 156-34 234-20"/>
+  </g>
+  <g fill="url(#leaf)">
+    <path d="M132 332c14-36 48-56 86-55-10 32-38 52-86 55z"/>
+    <path d="M204 310c26-32 66-40 98-28-22 28-54 36-98 28z" fill="url(#leaf2)"/>
+    <path d="M296 286c28-26 66-28 96-10-26 22-58 26-96 10z"/>
+    <path d="M366 306c18-34 54-50 88-44-14 32-44 48-88 44z" fill="url(#leaf2)"/>
+    <path d="M432 326c22-30 56-38 86-26-20 26-50 34-86 26z"/>
+    <path d="M164 348c24-24 58-32 88-22-20 22-50 30-88 22z" fill="url(#leaf2)"/>
+    <path d="M294 342c22-28 58-38 92-28-22 26-54 34-92 28z"/>
+    <path d="M402 344c22-20 52-24 76-12-22 18-46 22-76 12z" fill="url(#leaf2)"/>
+  </g>
+  <g fill="#facc15" opacity=".85"><circle cx="252" cy="308" r="5"/><circle cx="342" cy="300" r="4"/><circle cx="438" cy="316" r="5"/></g>
+  <g>
+    <rect x="474" y="242" width="124" height="24" rx="6" fill="#065f46"/>
+    <path d="M486 266h100l-10 86H496z" fill="#0f766e"/>
+    <text x="536" y="300" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#99f6e4" text-anchor="middle">GREEN WASTE</text>
+    <circle cx="512" cy="356" r="10" fill="#0f172a"/><circle cx="560" cy="356" r="10" fill="#0f172a"/>
+  </g>
+  <g fill="#16a34a"><path d="M56 356c4-22 20-34 40-34-4 20-16 32-40 34z"/><path d="M84 358c10-20 28-26 46-20-12 18-28 24-46 20z" fill="#15803d"/></g>
+  <rect x="18" y="382" width="186" height="22" rx="11" fill="#0f172a" opacity=".72"/>
+  <text x="111" y="397" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">DEMO PHOTO · green waste</text>
+</svg>
